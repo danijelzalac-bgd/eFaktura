@@ -1,0 +1,26 @@
+﻿eFaktura - kako da počneš
+
+POKRETANJE
+Dupli klik na eFaktura.exe. Ništa se ne instalira.
+Ako Windows upozori: klikni "More info", pa "Run anyway".
+
+PRVIH 5 KORAKA
+1. Podešavanja: upiši PIB svoje firme i klikni "Popuni po PIB-u".
+2. Podešavanja, Rezervne kopije: uključi Google Drive.
+3. Partneri: dodaj kupca. Opet je dovoljan PIB.
+4. Artikli i usluge: dodaj šta prodaješ i cenu bez PDV-a.
+5. Fakture, Nova faktura: izaberi kupca i stavke, klikni "Proknjiži".
+
+KAD TI NEŠTO NIJE JASNO
+Klikni na ? pored polja ili naslova.
+Za sva pitanja i odgovore pritisni F1.
+
+VAŽNO
+- "Proknjiži" znači gotovo: faktura dobija broj i više se ne menja.
+- SEF prvo isprobaj na demo. Produkcija šalje prave fakture.
+- Svi podaci su u folderu "podaci". Ne briši ga.
+
+Tehnički detalji su u UPUTSTVO.md.
+
+by Danijel Zalac, 2027
+danijelzalac.bgd@gmail.com

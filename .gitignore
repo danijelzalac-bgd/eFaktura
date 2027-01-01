@@ -1,0 +1,7 @@
+podaci/
+kopije/
+*.exe
+*.db
+*.log
+*.tmp
+testdata/fuzz/
