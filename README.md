@@ -2,6 +2,8 @@
 
 Fakturisanje, zalihe i poslovne knjige za male firme i preduzetnike u Srbiji. Jedan `.exe`, bez instalacije, a podaci ostaju na tvom računaru.
 
+**[Preuzmi eFaktura.exe](https://github.com/danijelzalac-bgd/eFaktura/releases/latest/download/eFaktura.exe)** (Windows 10 ili 11), ili pogledaj [sva izdanja](https://github.com/danijelzalac-bgd/eFaktura/releases).
+
 **by Danijel Zalac, 2027** · danijelzalac.bgd@gmail.com
 
 ![Faktura](slike/faktura.png)
@@ -30,7 +32,7 @@ Fakturisanje, zalihe i poslovne knjige za male firme i preduzetnike u Srbiji. Je
 Plate, osnovna sredstva, fiskalna kasa, KEP, e-otpremnice, devizne fakture, evidencije PDV-a u SEF-u, više korisnika.
 
 ## Pokretanje
-Windows 10 ili 11 i Edge ili Chrome. Pokreni `eFaktura.exe`. Exe nije digitalno potpisan, pa Windows može da upozori.
+Windows 10 ili 11 i Edge ili Chrome. Pokreni `eFaktura.exe`. Exe nije digitalno potpisan, pa Windows može da upozori: klikni **More info**, pa **Run anyway**.
 
 Iz koda (potreban [Go](https://go.dev/dl/) 1.25 ili noviji):
 
